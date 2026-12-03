@@ -1,0 +1,6 @@
+[project]
+name = "campusflow"
+version = "1.0.0"
+description = "Локальная веб-система управления учебным процессом"
+requires-python = ">=3.11"
+dependencies = ["Flask>=3.1,<4.0"]
